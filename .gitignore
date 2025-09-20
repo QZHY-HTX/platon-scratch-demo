@@ -1,0 +1,25 @@
+# dependencies
+node_modules
+.pnp
+.pnp.js
+
+# production
+.next
+out
+dist
+build
+
+# misc
+.DS_Store
+*.log
+.env
+.env.local
+.env.production
+
+# lock files（可选，团队统一即可）
+# package-lock.json
+# yarn.lock
+
+# IDE
+.vscode
+.idea
